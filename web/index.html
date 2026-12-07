@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#142c28">
+  <title>AICanDo Controller</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top"><div class="mark">A<span>•</span></div><div><div class="brand">AICanDo</div><div class="subbrand">PHONE CONTROLLER</div></div><span id="connection" class="connection">Not paired</span></header>
+
+    <section id="pair-panel" class="panel">
+      <p class="eyebrow">CONNECT YOUR COMPUTER</p>
+      <h1>One code.<br>One screen.</h1>
+      <p class="intro">Run AICanDo on your computer, then enter the pairing code shown there.</p>
+      <form id="pair-form">
+        <label for="code">Pairing code</label>
+        <input id="code" name="code" inputmode="numeric" pattern="[0-9]{8}" maxlength="8" autocomplete="one-time-code" placeholder="00000000" required>
+        <button type="submit" class="primary">Pair computer <span>→</span></button>
+      </form>
+    </section>
+
+    <section id="controller" hidden>
+      <div class="device-row"><span class="eyebrow">CONNECTED COMPUTER</span><strong id="device-name">—</strong></div>
+      <section class="panel control-panel">
+        <div class="section-top"><span class="eyebrow">CONTROL</span><span id="status-pill" class="pill">Ready</span></div>
+        <h1>See it.<br>Sort it.</h1>
+        <p class="intro">Bring the task to the front on your computer, then capture the screen.</p>
+        <fieldset class="mode-picker">
+          <legend>Capture mode</legend>
+          <label><input type="radio" name="mode" value="auto" checked><span><strong>Auto-fill</strong><small>Enter answers on the computer</small></span></label>
+          <label><input type="radio" name="mode" value="assist"><span><strong>Assist</strong><small>Show answers here</small></span></label>
+        </fieldset>
+        <button id="capture" class="primary big">Capture screen <span>↗</span></button>
+        <button id="stop" class="secondary">Stop actions</button>
+        <p id="message" class="message" aria-live="polite">Ready to capture.</p>
+      </section>
+      <section id="results" class="results" hidden>
+        <div class="results-heading"><div><span class="eyebrow">FROM YOUR SCREEN</span><h2>Answers</h2></div><button id="preview-toggle" class="text-button">View capture</button></div>
+        <img id="preview" alt="Most recent computer screenshot" hidden>
+        <div id="answer-list"></div>
+        <p class="footnote">Check each answer and the computer screen before submitting anything.</p>
+      </section>
+      <button id="logout" class="logout">Disconnect phone</button>
+    </section>
+    <p id="error" class="error" role="alert" hidden></p>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>

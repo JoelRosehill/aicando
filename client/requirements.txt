@@ -1,0 +1,5 @@
+Pillow>=11,<13
+httpx>=0.27,<1
+websockets>=14,<18
+pyinstaller>=6,<7
+

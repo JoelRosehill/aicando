@@ -1,0 +1,17 @@
+.env
+client/config.json
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+*.spec
+server.log
+server.err.log
+server.pid
+releases/
+
+
+.pytest_cache/
+*.log
+
