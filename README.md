@@ -1,4 +1,17 @@
-# AICanDo
+<h1 align="center">AICanDo</h1>
+
+<p align="center">
+  <em>A phone-controlled desktop assistant that looks at your screen, asks DeepSeek what to do and runs the approved action.</em>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/client-python-3776ab?style=flat-square&labelColor=0a0a0a&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/ai-deepseek-4d6bfe?style=flat-square&labelColor=0a0a0a">
+  <img src="https://img.shields.io/badge/target-windows-0078d4?style=flat-square&labelColor=0a0a0a">
+  <img src="https://img.shields.io/badge/control-phone-c89b6a?style=flat-square&labelColor=0a0a0a">
+</p>
+
+---
 
 A phone-controlled assistant for visible Windows tasks. The computer client captures the connected displays, the local or remote server sends the image to DeepSeek, and the client can enter text or click visible choices. The phone also displays answers for manual use.
 
